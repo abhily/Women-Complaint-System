@@ -1,0 +1,6 @@
+flask
+flask-pymongo
+python-dotenv
+google-generativeai
+Werkzeug
+mistralai
